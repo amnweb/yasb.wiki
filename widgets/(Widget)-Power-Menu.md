@@ -50,6 +50,23 @@ power_menu:
 - **container_shadow:** Container shadow options.
 - **label_shadow:** Label shadow options.
 
+## Callbacks (Hotkey Only)
+This widget does not expose mouse callback configuration, but it does register a hotkey callback:
+
+| Callback | Description |
+|----------|-------------|
+| `toggle_power_menu` | Toggle the power menu overlay and popup window. |
+
+Example keybinding:
+
+```yaml
+power_menu:
+    type: "yasb.power_menu.PowerMenuWidget"
+    options:
+        keybindings:
+            - keys: "win+p"
+                action: "toggle_power_menu"
+
 ## Available Styles
 ```css
 .uptime {}
@@ -130,6 +147,3 @@ power_menu:
     font-weight: 600;
 }
 ```
-
-> [!NOTE]
-> Power Menu widget supports toggle visibility using the `toggle-widget powermenu` command in the CLI. More information about the CLI commands can be found in the [CLI documentation](https://github.com/amnweb/yasb/wiki/CLI#toggle-widget-visibility).
